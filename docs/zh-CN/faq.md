@@ -24,6 +24,10 @@ Windows 上默认在一台 Ubuntu 虚拟机里，虚拟机就是边界，电脑�
 
 能。电脑上打开[远程控制](../remote-control.md)，手机扫码，在手机浏览器里派任务、批准操作，Agent 继续在电脑上干活。
 
+### 能直接说话吗？
+
+能。问答里点「语音对话」，或在工作台点「语音模式」。它一直在听，出声回答，可以随时打断；说「那退出吧」就挂断。详见[语音对话](voice.md)。
+
 ### 怎么给 Agent 加工具？
 
 在 [Onigio 商店](https://onigio.com/store)找到 MCP 或 Skill，一条命令安装，例如 `onigio install store:mcp/<名字>`，密钥只留在你的电脑上。

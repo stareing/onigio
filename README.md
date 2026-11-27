@@ -40,6 +40,7 @@ The name comes from the Japanese *onigiri* (rice ball).
 | [Remote control](docs/remote-control.md) | Start a session on your computer from your phone. You get notified when a task finishes or needs your approval. |
 | [MCP servers and Skills](docs/mcp-and-skills.md) | Install tools for the agent with one command, e.g. `onigio install store:mcp/<name>`. Keys stay on your computer. |
 | [Command line](docs/cli.md) | The `onigio` CLI that powers the desktop app also works on its own in a terminal. |
+| [Voice conversation](docs/voice.md) | Talk instead of typing: it keeps listening, answers out loud, and you can cut in at any time. Say "bye" to hang up. On-device speech models in the desktop app. |
 | Rich answers | Math, chemical formulas, playable sheet music, molecules, maps and 3D models render in the conversation. |
 | Your own model | Point the app at your own model provider instead of the built-in models. |
 
@@ -62,6 +63,7 @@ To update, use **Help → Check for Updates** in the app, or install the latest 
 - [Desktop app](docs/desktop-app.md): install, sign in, sessions, permissions, the Linux VM
 - [Computer use](docs/computer-use.md): how the agent operates apps on your screen, and how you stay in control
 - [Remote control](docs/remote-control.md): drive the agent on your computer from your phone
+- [Voice conversation](docs/voice.md): talk to the agent, interrupt it, dictate, on-device speech models
 - [MCP servers and Skills](docs/mcp-and-skills.md): give the agent more tools
 - [Command-line agent](docs/cli.md): `onigio login`, `onigio remote-control`, `onigio install`, `onigio search`
 - [GitHub and Hugging Face trends](docs/trends.md): the open-source trend data on onigio.com

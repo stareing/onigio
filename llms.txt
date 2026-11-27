@@ -10,6 +10,7 @@ This repository holds Onigio's public documentation (CC BY 4.0). The application
 - [Desktop app](https://github.com/stareing/onigio/blob/main/docs/desktop-app.md): install, sign in, sessions, Linux VM
 - [Computer use](https://github.com/stareing/onigio/blob/main/docs/computer-use.md): per-app grants, screen glow, Esc to stop, 2-minute idle release
 - [Remote control](https://github.com/stareing/onigio/blob/main/docs/remote-control.md): drive the agent on your computer from your phone
+- [Voice conversation](https://github.com/stareing/onigio/blob/main/docs/voice.md): talk to the agent, barge-in, read aloud, dictation, on-device speech models
 - [MCP servers and Skills](https://github.com/stareing/onigio/blob/main/docs/mcp-and-skills.md)
 - [Command-line agent](https://github.com/stareing/onigio/blob/main/docs/cli.md)
 - [GitHub and Hugging Face trends](https://github.com/stareing/onigio/blob/main/docs/trends.md)

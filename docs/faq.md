@@ -24,6 +24,10 @@ On Windows, inside a Linux (Ubuntu) virtual machine by default; the VM is the bo
 
 Yes. Turn on [remote control](remote-control.md) on your computer, scan the QR code, and send tasks and approvals from your phone's browser. The agent keeps working on your computer.
 
+### Can I talk to it instead of typing?
+
+Yes. Start **Voice conversation** in Ask or **Voice mode** in the agent workspace. It keeps listening, reads its answers aloud, and you can interrupt it. Say something like "that's all, bye" to hang up. See [voice conversation](voice.md).
+
 ### How do I add tools to the agent?
 
 Install MCP servers and Skills from the [Onigio store](https://onigio.com/store) with one command, for example `onigio install store:mcp/<name>`. See [MCP servers and Skills](mcp-and-skills.md).
