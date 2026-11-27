@@ -1,0 +1,35 @@
+name: Bug report
+description: Something in Onigio does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Onigio version
+      description: Shown in Help → About, or on the download page.
+      placeholder: "1.1.2"
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where
+      options:
+        - Windows x64
+        - Windows ARM64
+        - Linux x64
+        - Linux ARM64
+        - Web (onigio.com)
+        - Phone browser
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+  - type: markdown
+    attributes:
+      value: Please remove personal data, keys and file contents you do not want to share before posting screenshots or logs.

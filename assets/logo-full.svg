@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 150" width="560" height="150" role="img" aria-label="Onigio">
+<title>Onigio</title>
+<defs><filter id="soft-glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter><style>
+@keyframes logoBlockPulse{0%,70%,100%{opacity:.55}15%,35%{opacity:1}}
+@keyframes logoTextPulse{0%,70%,100%{opacity:.7}15%,35%{opacity:1}}
+.logo-block{animation:logoBlockPulse 4.8s ease-in-out infinite}
+.logo-block-1{animation-delay:0s}.logo-block-2{animation-delay:.6s}.logo-block-3{animation-delay:1.2s}.logo-block-4{animation-delay:1.8s}
+.logo-text{animation:logoTextPulse 4.8s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.logo-block,.logo-text{animation:none;opacity:1}}
+</style>
+<linearGradient id="text-grad" gradientUnits="userSpaceOnUse" x1="170" y1="0" x2="530" y2="0"><stop offset="0" stop-color="#FF8A00"/><stop offset=".45" stop-color="#FFB800"/><stop offset="1" stop-color="#00D1FF"/></linearGradient></defs>
+<g transform="translate(5 5) scale(.7)"><rect width="200" height="200" rx="44" fill="#0F172A"/><g filter="url(#soft-glow)">
+<path class="logo-block logo-block-1" d="M36.48 92.20 A64 64 0 0 1 92.20 36.48" fill="none" stroke="#FF8A00" stroke-width="15" stroke-linecap="round"/>
+<path class="logo-block logo-block-2" d="M107.80 36.48 A64 64 0 0 1 163.52 92.20" fill="none" stroke="#FFB800" stroke-width="15" stroke-linecap="round"/>
+<path class="logo-block logo-block-3" d="M163.52 107.80 A64 64 0 0 1 107.80 163.52" fill="none" stroke="#00D1FF" stroke-width="15" stroke-linecap="round"/>
+<path class="logo-block logo-block-4" d="M92.20 163.52 A64 64 0 0 1 36.48 107.80" fill="none" stroke="#0085FF" stroke-width="15" stroke-linecap="round"/>
+<ellipse class="logo-block logo-block-2" cx="100" cy="80" rx="8.5" ry="16" fill="#F8FAFC" transform="rotate(0 100 80)"/>
+<ellipse class="logo-block logo-block-3" cx="81" cy="113" rx="8.5" ry="16" fill="#F8FAFC" transform="rotate(-32 81 113)"/>
+<ellipse class="logo-block logo-block-4" cx="119" cy="113" rx="8.5" ry="16" fill="#F8FAFC" transform="rotate(32 119 113)"/>
+</g></g>
+<g class="logo-text" filter="url(#soft-glow)">
+<g fill="none" stroke="url(#text-grad)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><circle cx="206" cy="76" r="30"/>
+<path d="M266 50 V102 M266 74 C266 44 306 44 306 76 V102"/><path d="M336 50 V102"/>
+<circle cx="392" cy="76" r="26"/><path d="M418 50 V116 C418 142 382 142 372 124"/>
+<path d="M452 50 V102"/><circle cx="504" cy="76" r="30"/></g>
+<g fill="url(#text-grad)"><circle cx="336" cy="26" r="9"/><circle cx="452" cy="26" r="9"/></g></g>
+</svg>
