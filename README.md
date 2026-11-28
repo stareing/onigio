@@ -67,6 +67,7 @@ To update, use **Help → Check for Updates** in the app, or install the latest 
 - [MCP servers and Skills](docs/mcp-and-skills.md): give the agent more tools
 - [Command-line agent](docs/cli.md): `onigio login`, `onigio remote-control`, `onigio install`, `onigio search`
 - [GitHub and Hugging Face trends](docs/trends.md): the open-source trend data on onigio.com
+- [Open-source projects we build on](docs/acknowledgements.md)
 - [FAQ](docs/faq.md)
 - [Changelog](CHANGELOG.md)
 
